@@ -1,6 +1,10 @@
 {
     "name": "pushinbr/pam-core-api",
     "description": "Compatibility package for pushinbr/pam-contracts.",
+    "homepage": "https://pamphp.com/packages/contracts/",
+    "support": {
+        "docs": "https://pamphp.com/packages/contracts/"
+    },
     "type": "metapackage",
     "abandoned": "pushinbr/pam-contracts",
     "license": "Apache-2.0",
